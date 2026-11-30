@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sonora</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_songs">Songs</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_artists">Artists</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+    <string name="permission_title">Unlock Your Music Library</string>
+    <string name="permission_body">Sonora needs audio access to scan songs, albums, and artwork stored on your device. Everything stays 100% offline.</string>
+    <string name="permission_grant">Grant Audio Access</string>
+    <string name="permission_settings">Open App Settings</string>
+    <string name="empty_library_title">No Audio Files Found</string>
+    <string name="empty_library_body">Add MP3, WAV, AAC, or M4A tracks to your device Music folder, then rescan your library.</string>
+    <string name="rescan_library">Rescan Library</string>
+    <string name="notification_channel_name">Music Playback</string>
+    <string name="notification_channel_desc">Media controls for active audio playback</string>
+</resources>

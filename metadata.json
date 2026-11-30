@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "Offline hi-fi music player with Media3 playback, playlists, favorites, sleep timer, and custom Material 3 design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
